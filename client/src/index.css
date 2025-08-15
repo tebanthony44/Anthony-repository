@@ -1,0 +1,17 @@
+@import 'tailwindcss';
+
+/* Mobile-first base tweaks */
+:root {
+	color-scheme: light;
+}
+
+html, body, #root {
+	height: 100%;
+}
+
+body {
+	margin: 0;
+	font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+	background: #0b1220;
+	color: #e6eaf2;
+}
